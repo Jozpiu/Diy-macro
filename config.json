@@ -1,0 +1,16 @@
+{
+  "serial_port": "COM5",
+  "baud_rate": 115200,
+  "ui": {
+    "title": "Meme Macro",
+    "columns": 3
+  },
+  "pads": [
+    { "id": 1, "label": "Risada", "audio": "sounds/risada.mp3", "momentary": true },
+    { "id": 2, "label": "Trombeta", "audio": "sounds/trombeta.mp3", "momentary": true },
+    { "id": 3, "label": "Bruh", "audio": "sounds/bruh.mp3", "momentary": true },
+    { "id": 4, "label": "Aplausos", "audio": "sounds/aplausos.mp3", "momentary": true },
+    { "id": 5, "label": "Fail", "audio": "sounds/fail.mp3", "momentary": true },
+    { "id": 6, "label": "Suspense", "audio": "sounds/suspense.mp3", "momentary": true }
+  ]
+}
